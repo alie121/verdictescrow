@@ -1,0 +1,22 @@
+{
+  "name": "verdict-escrow",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "VerdictEscrow \u2014 freelance escrow on Alkahest (Arkhai) judged by GenLayer Internet Court",
+  "license": "MIT",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "test": "python3 tests/test_verdict_logic.py && node scripts/smoke.mjs --offline",
+    "build": "esbuild app/main.mjs --bundle --format=esm --minify --outfile=app/bundle.js"
+  },
+  "dependencies": {
+    "alkahest-ts": "1.1.2",
+    "genlayer-js": "2.2.1",
+    "viem": "^2.58.14"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

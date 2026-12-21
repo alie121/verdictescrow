@@ -1,0 +1,132 @@
+{
+  "court": {
+    "address": "0xD8771c102d3F76581fFD40F09ec11977435a7fbb",
+    "deployTx": "0x26a7703dc39a2816596d7968c67d62d191f37019c923a679a225c07341fc2336",
+    "network": "studionet",
+    "chainId": 61999
+  },
+  "roles": {
+    "client": "0x08520fAbA9f69A53B4d52812afd3cc19C15CEb38",
+    "freelancer": "0x63B1d7d784a5188b6B3637590fa2A4924ddfaac7",
+    "oracle": "0x7fa88C8FA1F6768a7409ba8a3Cc7D41d1F64F6d8"
+  },
+  "cases": {
+    "case-a-coffee-copy": {
+      "caseId": "case-a-coffee-copy",
+      "amountWei": "4000000000000000",
+      "amountEth": "0.004",
+      "escrowUid": "0xda8e770f276a0e5608552f4e6c7611c4af44c0fc1287e96f932795ccd7224203",
+      "escrowTx": "0x02c73d4fec72c2d4ea5746b4b6420eca5ecdcc66587d8d7f1dabb4561f0ebcfe",
+      "arbiter": "0x264fEfd1B4AF4CA3BFC094eBf1ea24E45f71cbC5",
+      "oracle": "0x7fa88C8FA1F6768a7409ba8a3Cc7D41d1F64F6d8",
+      "expiration": "1798455631",
+      "status": "settled",
+      "fulfillmentUid": "0xf4584b9dd88b1cf367d3b3b0777e925a48a977b14997a660286bd27a15ddc73f",
+      "fulfillmentTx": "0x07b521348800b86931976de49c747b2f0be2ade9f2f6596f347b33b38bbee5f2",
+      "openCaseTx": "0x714b7b598a90d702e523af86b8b39839904bae8e7dac5a71703540b6de1891e9",
+      "freelancerEvidenceTx": "0xd03605e268bf678b6f6deb38e09d7a27f8e49fd6e346c6bc1e8e44b287cf0564",
+      "disputeFiledTx": "0x9179b76ce5a97bac482465ccd5157c8072731ac443c76fff491cbceca60132ac",
+      "judgeTx": "0xa0ab2f42049015bd815de4be43d14b3d4d320a638be7addc448cdf3253a475a2",
+      "verdict": {
+        "criteria_checklist": [
+          {
+            "criterion": "Headline is at most 8 words",
+            "met": true
+          },
+          {
+            "criterion": "Sub-headline is at most 20 words",
+            "met": true
+          },
+          {
+            "criterion": "Exactly three feature bullets, each naming a concrete benefit",
+            "met": true
+          },
+          {
+            "criterion": "Warm, playful tone mentioning fresh-roasted beans delivered monthly",
+            "met": true
+          },
+          {
+            "criterion": "Copy states the subscription price",
+            "met": false
+          }
+        ],
+        "reasoning": "Four of five acceptance criteria are met: the copy meets both word limits, includes exactly three concrete-benefit bullets, and uses a warm, playful tone while describing freshly roasted beans delivered monthly. The price placeholder does not state the subscription price, so that criterion remains unmet even though the client did not supply a figure; 75% reflects the substantial work delivered.",
+        "split_freelancer_pct": 75,
+        "verdict": "split"
+      },
+      "splits": [
+        {
+          "recipient": "0x63B1d7d784a5188b6B3637590fa2A4924ddfaac7",
+          "amountWei": "3000000000000000"
+        },
+        {
+          "recipient": "0x08520fAbA9f69A53B4d52812afd3cc19C15CEb38",
+          "amountWei": "1000000000000000"
+        }
+      ],
+      "supersededFulfillmentUid": "0xa82d1dd7cc54fd3825b5fae4e37112a23a5bbb3d2ead1e90ecc8ee7c84f577d6",
+      "fulfillmentViaSplitter": true,
+      "arbitrateTx": "0x23d2232a7cfcb861052c3d115264a2cd784f76e067635f5c94f276ffd8723799",
+      "settlementTx": "0xe627913065b2a79559e639592ba8a7d64fc09423e672c59b8be86a8142bd00bd",
+      "balanceDeltasEth": {
+        "client": "0.001",
+        "freelancer": "0.003"
+      },
+      "markSettledTx": "0x7fc399091a53968744120c805fe2f104c32eacf32520b87c7339aa28f270604d"
+    },
+    "case-b-blog-post": {
+      "caseId": "case-b-blog-post",
+      "amountWei": "3000000000000000",
+      "amountEth": "0.003",
+      "escrowUid": "0x56b809200f23870e79040e32eb98710c9f1ba5975113f5d4439b88431f1ecacd",
+      "escrowTx": "0x9f150b81c37af74d192d9f9b69909b9d878c051d9bca199afb6ba1057cf780d1",
+      "arbiter": "0x264fEfd1B4AF4CA3BFC094eBf1ea24E45f71cbC5",
+      "oracle": "0x7fa88C8FA1F6768a7409ba8a3Cc7D41d1F64F6d8",
+      "expiration": "1798455881",
+      "status": "settled",
+      "fulfillmentUid": "0x1fb16052b22a543ea77d3707fa0115e4211d0a824775176154166d7ed0cbbb4e",
+      "fulfillmentTx": "0x9fc49e52aae9f4d5ea949f830d2cf2d81e7dd6c5f56feaf3ae1b644ec254cad2",
+      "fulfillmentViaSplitter": true,
+      "openCaseTx": "0x5a4a9cf3f617cd3ebd9145963a76853623dd988434824bb9e89fc0b4f34a7131",
+      "freelancerEvidenceTx": "0xfa19ac4fc69927ca1e6f6f70769549878795981ed30bf6fd6cc7c2457442d764",
+      "disputeFiledTx": "0xd4efaeb7ae3c9fd30dbd3fcaaa732c70b54f760374f2677b4b5196e003bb3ca7",
+      "judgeTx": "0xe6221183bcf7ffae0226557c4f65ebe1f199a67687ac33d549f5273ae692ac25",
+      "verdict": {
+        "criteria_checklist": [
+          {
+            "criterion": "Post is at least 450 words",
+            "met": false
+          },
+          {
+            "criterion": "Explains validator consensus / equivalence principle for subjective outcomes",
+            "met": false
+          },
+          {
+            "criterion": "Cites at least three sources with URLs",
+            "met": false
+          },
+          {
+            "criterion": "Written for Ethereum developers new to GenLayer",
+            "met": false
+          }
+        ],
+        "reasoning": "The delivered draft is roughly 60 words against a 450-word minimum, contains zero cited sources, does not explain validator consensus or the equivalence principle for subjective outcomes, and is generic marketing copy rather than content written for Ethereum developers new to GenLayer. No acceptance criterion is met, so the client's dispute is fully supported.",
+        "split_freelancer_pct": 0,
+        "verdict": "refund"
+      },
+      "arbitrateTx": "0xd0571ffde478ed0b0b5fe3e1560bce853315c321dbb57dc64c5eafb65f08e757",
+      "splits": [
+        {
+          "recipient": "0x08520fAbA9f69A53B4d52812afd3cc19C15CEb38",
+          "amountWei": "3000000000000000"
+        }
+      ],
+      "settlementTx": "0x2436f54893c65192044497a609c60ccceaa85d17076791dd7ca15da89d624066",
+      "balanceDeltasEth": {
+        "client": "0.003",
+        "freelancer": "0"
+      },
+      "markSettledTx": "0x3dac8e8af955f4cc2375dab496e56d39618fdd25f6dc66ab0575f4881a71f949"
+    }
+  }
+}
