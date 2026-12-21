@@ -52,7 +52,7 @@ function caseHtml(id, rec) {
 }
 
 async function load() {
-  state = await (await fetch('/state.json')).json();
+  state = await (await fetch('../state.json')).json();
   document.getElementById('cases').innerHTML =
     Object.entries(state.cases).map(([id, rec]) => caseHtml(id, rec)).join('');
   refreshLive();
